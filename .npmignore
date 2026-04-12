@@ -1,0 +1,31 @@
+# Source files (only ship dist/)
+src/
+tests/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+.gitignore
+.eslintrc
+.prettierrc
+
+# Tests
+coverage/
+.nyc_output/
+jest.config.js
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env*

@@ -1,0 +1,47 @@
+{
+  "name": "apogeoapi",
+  "version": "1.0.2",
+  "description": "Official TypeScript/JavaScript SDK for ApogeoAPI — IP geolocation, countries, cities, and exchange rates",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "apogeoapi",
+    "geography",
+    "geolocation",
+    "ip",
+    "countries",
+    "states",
+    "cities",
+    "exchange-rates",
+    "ip-geolocation",
+    "api",
+    "sdk",
+    "typescript"
+  ],
+  "author": "ApogeoAPI <support@apogeoapi.com>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "axios-retry": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/APOGEOAPI/apogeoapi-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/APOGEOAPI/apogeoapi-js/issues"
+  },
+  "homepage": "https://apogeoapi.com"
+}
