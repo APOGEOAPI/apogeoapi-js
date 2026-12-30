@@ -507,7 +507,7 @@ app.post('/webhooks/geo-api', express.raw({ type: 'application/json' }), async (
 
     case 'subscription.canceled':
       console.log('❌ Subscription canceled');
-      // Downgrade user to free tier
+      // The plan ended: remove its features
       break;
   }
 

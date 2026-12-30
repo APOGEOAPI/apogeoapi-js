@@ -98,7 +98,7 @@ export class BillingClient {
   /**
    * Cancel subscription at end of current billing period
    *
-   * User will keep access until period ends, then downgrade to free tier
+   * User will keep access until period ends, then the plan ends
    *
    * @returns Success response
    */
